@@ -28,6 +28,7 @@
                             '<label>Description</label>' +
                             '<input id="projectDescription" placeholder="Enter description">' +
                         '</div>' +
+        
                         '<div class="dxp-actions">' +
                             '<button id="createBtn">Create Project</button>' +
                         '</div>' +
