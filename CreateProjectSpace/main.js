@@ -28,11 +28,6 @@
                             '<label>Description</label>' +
                             '<input id="projectDescription" placeholder="Enter description">' +
                         '</div>' +
-                 '<div class="dxp-field">' +
-                            '<label>Notes</label>' +
-                            '<input id="projectNotes" placeholder="Enter notes">' +
-                        '</div>' +
-        
                         '<div class="dxp-actions">' +
                             '<button id="createBtn">Create Project</button>' +
                         '</div>' +
@@ -137,8 +132,7 @@ function createProjectRequest(
                 type: "Project Space",
                 dataelements: {
                     title: document.getElementById("projectName").value,
-                    description: document.getElementById("projectDescription").value,
-                    notes: document.getElementById("projectNotes").value
+                    description: document.getElementById("projectDescription").value
                 }
             }
         ]
